@@ -60,6 +60,8 @@ putDB(locations[START_LOCATION])
 
 // random 7 dragon ball to locations
 function randomlocation(){
+    dragonBallsFound = [];                                   
+    document.querySelector("#dragonball-ic").innerHTML = "";
     const randomLocation = new Set([]);
     for(let i=0; randomLocation.size < 7; i++){
         const randomNumber = Math.floor(Math.random() * 15) + 1;

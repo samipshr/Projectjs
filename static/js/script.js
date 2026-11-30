@@ -261,10 +261,27 @@ function claimLocationReward(locationId) {
 //     changeSection(mainPage, locationPage);
 // });
 playBtn.addEventListener("click", function () {
+    newGame();
     hideNotice();
     setLocation(START_LOCATION);
     changeSection(mainPage, locationPage);
 });
+
+function newGame() {
+    resetPlayer();              
+    resetBattleProgress();      
+    claimedNpcRewards.clear();  
+    randomlocation();       
+    removeDB();    
+}
+
+// win popup: start over
+document.querySelector("#play-again-button").addEventListener("click", function () {
+    document.querySelector("#win-popup").close();
+    newGame();
+    changeSection(locationPage, mainPage);
+});
+
 
 const titleMapBtn = document.querySelector("#map-button");
 titleMapBtn.addEventListener("click", function () {
@@ -422,11 +439,7 @@ function playerDefeated() {
 
 // out of lives? out of tries, start again
 function gameOver() {
-    resetPlayer();
-    resetBattleProgress();
-    placeDragonBalls(); 
-    setLocation(START_LOCATION);
-    claimedNpcRewards.clear();
+    newGame();
     hideNotice();
     changeSection(battlePage, mainPage);
     alert("Game Over! You ran out of lives. Starting a new game.");
