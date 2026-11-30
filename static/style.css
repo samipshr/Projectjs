@@ -380,7 +380,7 @@ body{
   margin: 0;
   padding: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background-color: #65734b;
+  background-color: #0d1424;
   /* background-image: url("white for now "); */
   background-size: cover;
   background-position: center;
@@ -428,11 +428,20 @@ nav.header{
 }
 
 #game {
-  min-height: 100vh;
+  position: relative;
+  width: 95%;
+  max-width: 1000px;      
+  height: 85vh;           
+  margin: 2em auto;       
+  border: 4px solid #e5a82e;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+  overflow-y: auto;      
+  background-color: #172238;
 }
 
 #start-screen{
-  min-height: 100vh;
+  min-height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -469,7 +478,7 @@ nav.header{
 
 /* ===== merged from tem.html: settings popup ===== */
 #settings-button {
-    position: fixed;
+    position: absolute;
     top: 15px;
     right: 15px;
     padding: 10px 15px;
@@ -698,7 +707,7 @@ nav.header{
 
 #battle-screen {
     width: 100%;
-    min-height: 100vh;
+    min-height: 100%;
     background: #20232b;
     color: white;
     padding: 30px 15px;
@@ -813,7 +822,7 @@ nav.header{
 /* Settings button appears only on battle screen */
 
 #battle-screen #settings-button {
-    position: fixed;
+    position: absolute;
     top: 15px;
     right: 15px;
     padding: 10px 15px;
