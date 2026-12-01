@@ -445,5 +445,43 @@ function gameOver() {
     alert("Game Over! You ran out of lives. Starting a new game.");
 }
 
+// ===== SAVE =====
+const saveBtn = document.querySelector("#save_btn");
+saveBtn.addEventListener("click", function () {
 
+    // remember which location has which dragon ball right now
+    const ballSpots = {};
+    for (const id in locations) {
+        ballSpots[id] = locations[id].dragonball;
+    }
+
+    // everything else to save
+    const saveData = {
+        player: player,
+        inventory: inventory,
+        defeatedEnemies: Array.from(defeatedEnemies),
+        claimedNpcRewards: Array.from(claimedNpcRewards),
+        dragonBallsFound: dragonBallsFound,
+        ballSpots: ballSpots,
+        currentLocationId: currentLocationId
+    };
+
+    // send it to Flask
+    fetch("/api/save", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(saveData)
+    })
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (result) {
+            if (result.ok) {
+                showNotice("Game saved!");
+            }
+        })
+        .catch(function () {
+            showNotice("Could not save. Is the server running?");
+        });
+});
 
