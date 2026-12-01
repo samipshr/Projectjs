@@ -838,6 +838,14 @@ nav.header{
     padding: 1.5em;
     text-align: center;
 }
+#block-move-popup {
+    background-color: #172238;
+    color: whitesmoke;
+    border: 2px solid #e5a82e;
+    border-radius: 10px;
+    padding: 0 2rem 0 2rem;
+    text-align: center;
+}
 
 #win-popup::backdrop {
     background-color: #000000bf;
