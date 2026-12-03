@@ -37,13 +37,20 @@ const enemies = {
         health: 10,
         xp: 15
     },
-    // muscle_point: {
-    //     name: "Mutant",
-    //     image: " ",
-    //     background: "images/muscle-tower.jpg",
-    //     health: 10,
-    //     xp: 15        
-    // }
+    muscle_point: {
+        name: "Android 16",
+        image: "images/android16.png",
+        background: "images/muscle-tower.jpg",
+        health: 10,
+        xp: 15        
+    },
+    muscle_point: {
+        name: "Android 16",
+        image: "images/android16.png",
+        background: "images/muscle-tower.jpg",
+        health: 10,
+        xp: 15        
+    }
 };
 
 // battle state

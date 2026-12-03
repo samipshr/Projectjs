@@ -4,7 +4,7 @@ const START_LOCATION = "kame_point";
 const MAX_LIVES = 3;
 const START_HEALTH = 10;
 const XP_PER_LEVEL = 10;      // exp needed per level
-const HEALTH_PER_LEVEL = 3;   // max health gained on level up
+const HEALTH_PER_LEVEL = 2;   // max health gained on level up
 
 const player = {
     name: "Hero",
