@@ -4,7 +4,7 @@ const START_LOCATION = "kame_point";
 const MAX_LIVES = 3;
 const START_HEALTH = 10;
 const XP_PER_LEVEL = 10;      // exp needed per level
-const HEALTH_PER_LEVEL = 2;   // max health gained on level up
+const HEALTH_PER_LEVEL = 3;   // max health gained on level up
 
 const player = {
     name: "Hero",
@@ -19,7 +19,7 @@ const player = {
 
 // inventory - dunno what to do with this, you decide
 const itemData = {
-    "Kame House Meal": { heal: 2 },
+    "Kame House Meal": { heal: 3 },
     "good soup":       { heal: 3 },
     "senzu bean":      { heal: 4 },  
     "Village Herbs":   { heal: 2 },

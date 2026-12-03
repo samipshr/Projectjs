@@ -74,7 +74,7 @@
 }
 
 #map-screen {
-    background-color: rgb(197, 225, 248);
+    background-color: rgb(189, 224, 253);
     width: 100%;
     margin: auto;
     display: flex;
@@ -282,7 +282,7 @@
 }
 
 .bot{
-    background-color: rgb(174, 247, 221);
+    background-color: rgb(187, 252, 229);
     display: flex;
     width: 100%;
 }
@@ -556,7 +556,7 @@ nav.header{
     max-width: 850px;
     margin: 10px auto;
     padding: 12px;
-    background: #7a2a2a;
+    background: #b83037;
     border-radius: 8px;
     text-align: center;
 }
@@ -600,7 +600,7 @@ nav.header{
 }
 
 #battle-message {
-    background: #2b3a65;
+    background: #364879;
     padding: 15px;
     border-radius: 8px;
     margin: 20px 0;
@@ -679,7 +679,7 @@ nav.header{
     max-width: 850px;
     margin: 15px auto;
     padding: 20px;
-    background: rgba(35, 45, 65, 0.95);
+    background: rgba(35, 50, 77, 0.95);
     border: 2px solid #d6a044;
     border-radius: 12px;
     text-align: center;
@@ -687,6 +687,7 @@ nav.header{
 
 #dialogue-text {
     font-size: 18px;
+    color: #d5edf7;
     line-height: 1.6;
     margin-bottom: 20px;
 }
@@ -889,4 +890,59 @@ nav.header{
     justify-content: center;
     flex-wrap: wrap;
   }
+}
+
+#encounter {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    min-height: 450px;
+    padding: 25px;
+}
+
+#battle-actions button.attack,
+#battle-actions button.defend,
+#battle-actions button.item,
+#battle-actions button.run {
+    border: 3px solid #cfa329 !important;
+    border-radius: 10px !important;
+    box-sizing: border-box;
+}
+
+#battle-message {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-height: 45px;
+    margin: 15px auto;
+    padding: 15px 20px;
+    border: 2px solid #d6a64f;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: rgba(20, 20, 20, 0.8);
+    color: white;
+    text-align: center;
+}
+
+#encounter h2 {
+    display: block;
+    width: fit-content;
+    margin: 10px auto;
+    border: 2px solid #d6a64f;
+    border-radius: 8px;
+    padding: 8px 20px;
+    background-color: rgba(20, 20, 20, 0.8);
+    color: #ffd76a;
+}
+
+#enemy-name {
+    display: block;
+    width: fit-content;
+    margin: 10px auto;
+    border: 3px solid #d6a64f;
+    border-radius: 10px;
+    padding: 10px 25px;
+    background-color: rgba(57, 56, 56, 0.8);
+    color: white;
 }

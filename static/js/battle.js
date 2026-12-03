@@ -3,23 +3,47 @@
 // One enemy per map location - going to map a proper enemy layout so player doesn't get stuck
 const enemies = {
     satan_point: {
-        name: "Martial Artist",
-        image: "images/bandit.jpg",
+        name: "Yamcha",
+        image: "images/yamcha.png",
+        background: "images/satan-city.jpg",
         health: 5,
-        xp: 10
+        xp: 5
     },
     pilaf_point: {
         name: "Android 17",
-        image: "images/android17.jpg",
-        health: 10,
-        xp: 30
+        image: "images/android_17.png",
+        background: "images/pilaf-castle.jpg",
+        health: 8,
+        xp: 10
     },
     central_point: {
         name: "Cell",
         image: "images/celldbz.png",
-        health: 8,
+        background: "images/central-capital.jpg",
+        health: 15,
+        xp: 10
+    },
+    jungle_point: {
+        name: "Broly - Legendary Super Saiyan",
+        image: "images/broly.png",
+        background: "images/primal-jungle.jpg",
+        health: 45,
         xp: 25
-    }
+    },
+    jingeru_point: {
+        name: "Raditz",
+        image: "images/raditz.png",
+        background: "images/jingeru-village.jpg",
+        health: 10,
+        xp: 15
+    },
+    // muscle_point: {
+    //     name: "Mutant",
+    //     image: " ",
+    //     background: "images/muscle-tower.jpg",
+    //     health: 10,
+    //     xp: 15        
+    // }
 };
 
 // battle state
@@ -74,6 +98,8 @@ function startEncounter(locationId) {
         ...template,
         maxHealth: template.health
     };
+    document.getElementById("encounter").style.backgroundImage =
+    `url("${currentEnemy.background}")`;
     battleActive = true;
     // Hide the location/conversation page
     // and show the battle page instead.
