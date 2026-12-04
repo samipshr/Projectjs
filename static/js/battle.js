@@ -120,6 +120,7 @@ function attackEnemy() {
         winBattle(damage);
         return;
     }
+    attackSound.play();
     enemyTurn(0, "You dealt " + damage + " damage to " + currentEnemy.name + "!");
 }
 
