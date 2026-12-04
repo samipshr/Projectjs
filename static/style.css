@@ -203,7 +203,7 @@
     margin: 0;
     color: #111111;
     background-color: rgba(244, 241, 241, 0.861); 
-    padding: 6px 12px;
+    padding: 0;
     border-radius: 15px;
     font-size: clamp(8px, 1.8vw, 18px);
     width: 55%;
@@ -237,8 +237,8 @@
     right: 9%
 }
 #papaya_db{
-    top:72.5%;
-    right: 89.8%
+    top:29.3%;
+    right: 73.3%
 }
 #pilaf_db{
     top:10%;
@@ -269,8 +269,8 @@
     right: 89%
 }
 #karin_db{
-    top:96%;
-    right: 89%
+    top:72%;
+    right: 98%
 }
 #redribbon_db{
     top:14%;
@@ -675,30 +675,33 @@ nav.header{
 /* location dialogue */
 
 #dialogue-box {
-    width: 90%;
-    max-width: 850px;
+    position: absolute;
+    bottom:0%;      
+    left: 2%; 
+    width: 78%;
     margin: 15px auto;
-    padding: 20px;
+    padding: 0 8px 10px 8px;
     background: rgba(35, 50, 77, 0.95);
     border: 2px solid #d6a044;
     border-radius: 12px;
     text-align: center;
+  
 }
 
 #dialogue-text {
-    font-size: 18px;
+    font-size: clamp(10px, 1.8vw, 15px);
     color: #d5edf7;
     line-height: 1.6;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
 #continue-button {
-    padding: 12px 30px;
+    padding: 1.5% 4%;
     border: none;
     border-radius: 8px;
     background: #d6a044;
     color: #20232b;
-    font-size: 16px;
+    font-size: clamp(10px, 1.8vw, 15px);
     font-weight: bold;
     cursor: pointer;
 }

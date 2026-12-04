@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fantastic Three</title>
     <link rel="stylesheet" href="style.css">
+    <script src="js/sound.js" defer></script>
     <script src="js/player.js" defer></script>
     <script src="js/battle.js" defer></script>
     <script src="js/script.js" defer></script>
@@ -157,6 +158,11 @@
             <div class="top">
                 <figure class="location-img">
                     <img id="location_img" src="images/kame_house.jpg" alt="Kamehouse">
+                    <!-- Location dialogue -->
+                    <div id="dialogue-box">
+                        <p id="dialogue-text"></p>
+                        <button id="continue-button" type="button">Continue</button>
+                    </div>
                 </figure>
             </div>
 
@@ -164,10 +170,10 @@
             <p id="notice" class="hidden"></p>
 
             <!-- Location dialogue -->
-            <div id="dialogue-box">
+            <!-- <div id="dialogue-box">
                 <p id="dialogue-text"></p>
                 <button id="continue-button" type="button">Continue</button>
-            </div>
+            </div> -->
 
             <div class="bot">
                 <div class="left">

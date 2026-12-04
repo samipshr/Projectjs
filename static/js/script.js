@@ -51,6 +51,7 @@ const guidePageNumber = document.querySelector("#guide-page-number");
 let currentGuidePage = 0;
 
 
+
 // location data
 
 const location_img = document.querySelector("#location_img");
@@ -201,11 +202,13 @@ function showGuidePage(pageNumber) {
 guideBtn.addEventListener("click", function() {
     showGuidePage(0);
     guidePopup.showModal();
+    click.play();
 });
 
 // Close the guide
 closeGuideBtn.addEventListener("click", function() {
     guidePopup.close();
+    click.play();
 });
 
 // Previous page
@@ -213,6 +216,7 @@ previousGuideBtn.addEventListener("click", function() {
     if (currentGuidePage > 0) {
         showGuidePage(currentGuidePage - 1);
     }
+    click.play();
 });
 
 // Next page
@@ -220,6 +224,7 @@ nextGuideBtn.addEventListener("click", function() {
     if (currentGuidePage < guidePages.length - 1) {
         showGuidePage(currentGuidePage + 1);
     }
+    click.play();
 });
 // function for change section
 // the settings button only exists outside of the start screen
@@ -282,6 +287,7 @@ playBtn.addEventListener("click", function () {
     hideNotice();
     setLocation(START_LOCATION);
     changeSection(mainPage, locationPage);
+    click.play();
 });
 
 function newGame() {
@@ -290,6 +296,7 @@ function newGame() {
     claimedNpcRewards.clear();  
     randomlocation();       
     removeDB();    
+    visitedLoc.clear();
 }
 
 // win popup: start over
@@ -312,6 +319,7 @@ mapBtn.addEventListener("click", function(evt){
     if (blockedByBattle()) return;
     removeDB()
     changeSection(locationPage, mapPage);
+    click.play();
 });
 
 // change to start screen when click menu button from location screen
@@ -320,6 +328,7 @@ menuBtn.addEventListener("click", function(evt){
     if (blockedByBattle()) return;
     changeSection(locationPage, mainPage);
     removeDB()
+    click.play();
 });
 
 // back to location screen when click back button from map screen
@@ -328,6 +337,7 @@ backBtn.addEventListener("click", function(evt){
     // re-create db when back btn is clicked
     putDB(locations[currentLocationId])
     changeSection(mapPage, locationPage);
+    click.play();
 });
 
 // // back to the map
@@ -362,17 +372,25 @@ const points = document.querySelectorAll("#map-screen .location_icon");
 //     current.style.width = "3%";
 // }
 
+// Identify visited locations
+const visitedLoc = new Set();
+
 function setLocation(id) {
     const loc = locations[id];
     if (!loc) return;
     currentLocationId = id;
+    visitedLoc.add(id)
     location_img.src = loc.img;
     location_img.alt = loc.alt;
     dialogueText.textContent = loc.dialogue;
     putDB(loc);
     document.querySelector("#dialogue-box").classList.remove("hidden");
     points.forEach(function (point) {
-        point.src = "images/mappoint.png";
+        if (visitedLoc.has(point.id)){
+            point.src = "images/mappoint_red.png";
+        }else{
+            point.src = "images/mappoint.png";
+        }
         point.style.width = "2%";
     });
     const current = document.getElementById(id);
@@ -404,6 +422,7 @@ points.forEach(function(point){
         evt.preventDefault();
         if (blockedByBattle()) return;
         hideNotice();
+        click.play();
         // link map location
         if (Object.values(locations[currentLocationId]).includes(point.id) || currentLocationId === point.id){
             setLocation(point.id);
@@ -438,6 +457,7 @@ continueBtn.addEventListener("click", function() {
         changeSection(locationPage, mapPage);
     }
     removeDB()
+    click.play();
 });
 
 // return 
@@ -449,6 +469,7 @@ battleMapBtn.addEventListener("click", function() {
     }
     endEncounter();
     changeSection(battlePage, mapPage);
+    click.play();
 });
 
 // death/game over
@@ -478,6 +499,7 @@ function gameOver() {
 // ===== SAVE =====
 const saveBtn = document.querySelector("#save_btn");
 saveBtn.addEventListener("click", function () {
+    click.play();
 
     // remember which location has which dragon ball right now
     const ballSpots = {};
