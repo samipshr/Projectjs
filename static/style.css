@@ -685,7 +685,10 @@ nav.header{
     border: 2px solid #d6a044;
     border-radius: 12px;
     text-align: center;
-  
+}
+
+#dialogue-box:hover {
+    background:  rgba(35, 50, 77, 0.6);
 }
 
 #dialogue-text {

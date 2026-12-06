@@ -148,6 +148,7 @@ function attackEnemy() {
 function defendPlayer() {
     if (!battleActive) return;
     const block = rollDamage();
+    defendSound.play();
     enemyTurn(block, "You rolled " + block + " defense!");
 }
 
@@ -176,10 +177,12 @@ function useItem() {
         item => item.quantity > 0 && item.heal > 0
     );
     if (!healingItem) {
+        emptySound.play();
         showMessage("You have no healing items!");
         return;
     }
     if (player.health === player.maxHealth) {
+        emptySound.play();
         showMessage("Your health is already full!");
         return;
     }
@@ -200,6 +203,7 @@ function runAway() {
         battleActive = false;
         setActionsEnabled(false);
         document.getElementById("fight-again").classList.remove("hidden");
+        runSound.play();
         showMessage("You successfully escaped! The enemy is still here if you come back.");
     } else {
         enemyTurn(0, "You couldn't escape!");

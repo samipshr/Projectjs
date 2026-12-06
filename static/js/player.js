@@ -124,6 +124,7 @@ function healPlayer(amount) {
         player.health = player.maxHealth;
     }
     updatePlayerDisplay();
+    healSound.play();
 }
 
 function restoreFullHealth() {
