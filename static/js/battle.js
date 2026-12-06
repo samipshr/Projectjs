@@ -59,7 +59,7 @@ const enemies = {
         xp: 10   
     },
     north_point: {
-        name: "Friza",
+        name: "Friza (weakened)",
         image: "images/friza.png",
         background: "images/north-capital.jpg",
         health: 20,
