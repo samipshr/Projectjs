@@ -50,6 +50,20 @@ const enemies = {
         background: "images/yunzabit-height.jpg",
         health: 15,
         xp: 10      
+    },
+    papaya_point: {
+        name: "Goblin",
+        image: "images/weak.png",
+        background: "images/papaya-island.jpg",
+        health: 5,
+        xp: 10   
+    },
+    north_point: {
+        name: "Friza",
+        image: "images/friza.png",
+        background: "images/north-capital.jpg",
+        health: 20,
+        xp: 15   
     }
 };
 
