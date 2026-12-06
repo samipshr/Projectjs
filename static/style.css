@@ -431,7 +431,7 @@ nav.header{
   position: relative;
   width: 95%;
   max-width: 1000px;      
-  height: 85vh;           
+  height: auto;           
   margin: 2em auto;       
   border: 4px solid #e5a82e;
   border-radius: 12px;
@@ -441,7 +441,7 @@ nav.header{
 }
 
 #start-screen{
-  min-height: 100%;
+  min-height: 70vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -721,7 +721,7 @@ nav.header{
 #battle-screen #encounter {
     width: 100%;
     max-width: 850px;
-    margin: 30px auto;
+    margin: 29px auto;
     background: #303642;
     border: 2px solid #d6a044;
     border-radius: 15px;
@@ -811,7 +811,8 @@ nav.header{
 
 /* Player stats during battle */
 
-.battle-player-stats {
+/* the old player status */
+/* .battle-player-stats {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
@@ -820,8 +821,38 @@ nav.header{
     padding: 15px;
     background: #20232b;
     border-radius: 10px;
+} */
+
+.battle-controls {
+    display: flex;
+    align-items: stretch;
+    gap: 15px;
 }
 
+.battle-controls #battle-actions {
+    flex: 1;
+}
+
+.battle-player-stats {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    width: 160px;
+    padding: 15px;
+    background: rgba(20, 20, 20, 0.8);
+    border: 2px solid #d6a64f;
+    border-radius: 10px;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+}
+
+.battle-player-stats p {
+    margin: 0;
+}
 
 /* Settings button appears only on battle screen */
 
@@ -858,17 +889,24 @@ nav.header{
 /* makes the dialogue and battle layout work on small screens */
 @media (max-width: 600px) {
     #battle-screen #enemy-image {
-        width: 150px;
-        height: 150px;
+        width: 140px;
+        height: 140px;
     }
 
     #battle-screen #battle-actions {
         grid-template-columns: 1fr;
     }
 
-    .battle-player-stats {
+    .battle-controls {
         flex-direction: column;
-        gap: 5px;
+    }
+
+    .battle-player-stats {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
 
     #dialogue-text {
@@ -900,8 +938,8 @@ nav.header{
     background-position: center;
     background-repeat: no-repeat;
     border-radius: 15px;
-    min-height: 450px;
-    padding: 25px;
+    min-height: 200px;
+    padding: 15px;
 }
 
 #battle-actions button.attack,
@@ -948,4 +986,13 @@ nav.header{
     padding: 10px 25px;
     background-color: rgba(57, 56, 56, 0.8);
     color: white;
+}
+
+#battle-screen #battle-map-button {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    margin-top: 0;
+    padding: 10px 15px;
+    z-index: 10;
 }

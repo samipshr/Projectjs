@@ -205,6 +205,8 @@
 
             <!-- Settings appears ONLY on this screen -->
             <button id="settings-button" type="button" onclick="openMenu()"> ⚙ Settings</button>
+            <button id="fight-again" class="hidden" type="button" onclick="fightAgain()"> Fight Again </button>
+            <button id="battle-map-button" type="button"> Return to Map </button>            
             <div id="encounter">
                 <h2>Encounter!</h2>
                 <h3 id="enemy-name">Enemy</h3>
@@ -217,23 +219,25 @@
                 An enemy appears!
             </div>
 
-            <div id="battle-actions">
-                <button type="button" onclick="attackEnemy()" class="attack"> Attack </button>
-                <button type="button" onclick="defendPlayer()" class="defend"> Defend </button>
-                <button type="button" onclick="useItem()" class="item"> Use Item </button>
-                <button type="button" onclick="runAway()" class="run"> Run Away </button>
+            <!-- for the player status to be on side with the other buttons during battle -->
+            <div class="battle-controls">
+                <div id="battle-actions">
+                    <button type="button" onclick="attackEnemy()" class="attack"> Attack </button>
+                    <button type="button" onclick="defendPlayer()" class="defend"> Defend </button>
+                    <button type="button" onclick="useItem()" class="item"> Use Item </button>
+                    <button type="button" onclick="runAway()" class="run"> Run Away </button>
+                </div>
+
+                <!-- Player stats in battle -->
+                <div class="battle-player-stats">
+                    <p>Level: <span id="battle-level">1</span></p>
+                    <p>Health: <span id="battle-health">10/10</span></p>
+                    <p>XP: <span id="battle-xp">0</span>/10</p>
+                    <p>Lives: <span id="battle-lives">3</span></p>
+                </div>
             </div>
           </div>
-            <button id="fight-again" class="hidden" type="button" onclick="fightAgain()"> Fight Again </button>
-            <button id="battle-map-button" type="button"> Return to Map </button>
 
-            <!-- Player stats in battle -->
-            <div class="battle-player-stats">
-                <p>Level: <span id="battle-level">1</span></p>
-                <p>Health: <span id="battle-health">10/10</span></p>
-                <p>XP: <span id="battle-xp">0</span>/10</p>
-                <p>Lives: <span id="battle-lives">3</span></p>
-            </div>
         </section>
     </main>
 </body>

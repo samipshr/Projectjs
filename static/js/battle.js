@@ -35,21 +35,21 @@ const enemies = {
         image: "images/raditz.png",
         background: "images/jingeru-village.jpg",
         health: 10,
-        xp: 15
+        xp: 10
     },
     muscle_point: {
         name: "Android 16",
         image: "images/android16.png",
         background: "images/muscle-tower.jpg",
-        health: 10,
-        xp: 15        
+        health: 15,
+        xp: 10        
     },
-    muscle_point: {
-        name: "Android 16",
-        image: "images/android16.png",
-        background: "images/muscle-tower.jpg",
-        health: 10,
-        xp: 15        
+    yunzabit_point: {
+        name: "Piccolo (former)",
+        image: "images/piccolo.png",
+        background: "images/yunzabit-height.jpg",
+        health: 15,
+        xp: 10      
     }
 };
 
