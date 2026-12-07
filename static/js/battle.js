@@ -141,14 +141,14 @@ function attackEnemy() {
         winBattle(damage);
         return;
     }
-    attackSound.play();
+    playSound(attackSound);
     enemyTurn(0, "You dealt " + damage + " damage to " + currentEnemy.name + "!");
 }
 
 function defendPlayer() {
     if (!battleActive) return;
     const block = rollDamage();
-    defendSound.play();
+    playSound(defendSound);
     enemyTurn(block, "You rolled " + block + " defense!");
 }
 
@@ -177,12 +177,12 @@ function useItem() {
         item => item.quantity > 0 && item.heal > 0
     );
     if (!healingItem) {
-        emptySound.play();
+        playSound(emptySound);
         showMessage("You have no healing items!");
         return;
     }
     if (player.health === player.maxHealth) {
-        emptySound.play();
+        playSound(emptySound);
         showMessage("Your health is already full!");
         return;
     }
@@ -203,7 +203,7 @@ function runAway() {
         battleActive = false;
         setActionsEnabled(false);
         document.getElementById("fight-again").classList.remove("hidden");
-        runSound.play();
+        playSound(runSound);
         showMessage("You successfully escaped! The enemy is still here if you come back.");
     } else {
         enemyTurn(0, "You couldn't escape!");

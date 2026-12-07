@@ -11,10 +11,28 @@ let emptySound = new Audio("sound/empty.wav");
 let runSound = new Audio("sound/run.wav");
 
 
-bgm.loop = true;    
+bgm.loop = true;
 bgm.volume = 0.2;   
+collectSound.volume = 0.5;
+attackSound.volume = 0.2;
+click.volume = 0.5;
+defendSound.volume = 0.5;
+healSound.volume = 0.5;
+emptySound.volume = 0.5;
+runSound.volume = 0.5;
+
 
 let mute = false;
+
+// function to play sound effects
+function playSound(sound) {
+    if (!mute){
+      sound.currentTime = 0; 
+      sound.play();
+    }
+}
+
+
 // play background music when click on the starting screen
 document.addEventListener("click", function() {
   if (!mute && bgm.paused)
