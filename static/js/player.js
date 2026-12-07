@@ -179,6 +179,11 @@ function closeMenu() {
     document.getElementById("game-menu").style.display = "none";
 }
 
+function openInventory() {
+    document.getElementById("game-menu").style.display = "flex";
+    showMenuPage("inventory-page");
+}
+
 function showMenuPage(pageId) {
     const menuButtons = document.getElementById("menu-buttons");
     const pages = document.querySelectorAll(".menu-page");

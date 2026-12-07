@@ -7,7 +7,7 @@ const enemies = {
         image: "images/yamcha.png",
         background: "images/satan-city.jpg",
         health: 5,
-        xp: 5
+        xp: 10
     },
     pilaf_point: {
         name: "Android 17",

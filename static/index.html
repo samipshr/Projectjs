@@ -89,7 +89,7 @@
             <!-- the main menu -->
             <div id="menu-buttons">
                 <button type="button" onclick="showMenuPage('inventory-page')">Inventory</button>
-                <button type="button" onclick="showMenuPage('something-page')">something?</button>
+
             </div>
 
             <!-- inventory -->
@@ -106,15 +106,15 @@
                     <img src="images/db.png" alt="db">
                     <img src="images/db.png" alt="db">
                 </figure>
-                <button type="button" onclick="showMenuPage('menu-buttons')">Back</button>
+                <button type="button" onclick="closeMenu()">Back</button>
             </div>
 
-            <!-- something page -->
+            <!-- something page
             <div id="something-page" class="menu-page">
                 <h3>idk, fish?</h3>
                 <p>idk, quit button ?</p>
                 <button type="button" onclick="showMenuPage('menu-buttons')">Back</button>
-            </div>
+            </div> -->
         </div>
     </div>
 
@@ -181,7 +181,7 @@
                     <button id="menu_btn">Main Menu</button>
                     <button id="map_btn">Map</button>
                     <button id="save_btn">Save</button>
-                    <button>...</button>
+                    <button id="inventory_btn" type="button" onclick="openInventory()">Inventory</button>
                 </div>
                 <div class="right">
                     <div class="live">
@@ -205,7 +205,7 @@
         <section id="battle-screen" class="hidden">
 
             <!-- Settings appears ONLY on this screen -->
-            <button id="settings-button" type="button" onclick="openMenu()"> ⚙ Settings</button>
+            <button id="settings-button" type="button" onclick="openInventory()"> Inventory </button>
             <button id="fight-again" class="hidden" type="button" onclick="fightAgain()"> Fight Again </button>
             <button id="battle-map-button" type="button"> Return to Map </button>            
             <div id="encounter">
