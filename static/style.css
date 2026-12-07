@@ -464,11 +464,17 @@ nav.header{
   padding: 1em 3em;
   font-size: 1em;
   cursor: pointer;
-  background-color: rgba(165, 18, 173, 0.493);
+  color: whitesmoke;
+  background-color: #30415c;
+  border: 1px solid #52627c;
+  border-radius: 6px;
+  transition: 0.2s;
 }
+
 
 .main-menu button:hover {
   background-color: blueviolet;
+  color: #172238;
 }
 
 .hidden {
