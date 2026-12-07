@@ -63,7 +63,7 @@ const enemies = {
         image: "images/friza.png",
         background: "images/north-capital.jpg",
         health: 20,
-        xp: 15   
+        xp: 25   
     }
 };
 
