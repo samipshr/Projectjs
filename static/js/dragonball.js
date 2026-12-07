@@ -106,7 +106,7 @@ function putDB(location){
         dbimg.addEventListener("click", function(evt){
             evt.preventDefault();
             collect();
-            collectSound.play();
+            playSound(collectSound);
         });
         figure.appendChild(dbimg);
     }
