@@ -27,7 +27,7 @@ const enemies = {
         name: "Broly - Legendary Super Saiyan",
         image: "images/broly.png",
         background: "images/primal-jungle.jpg",
-        health: 45,
+        health: 35,
         xp: 25
     },
     jingeru_point: {
