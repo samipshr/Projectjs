@@ -24,11 +24,31 @@ as they may engage in fights and defeat the final boss in the jungle.
 3.Collecting all the dragon balls is naturally the main objective as it is the win condition,
 collect all seven and you win the game, simple.
 
+# Technologies used:
+– VScode
+– Render
+– Git
+– Flask for backend data management
+– Chatgpt for backlog and Imgages
+
+# Instructions for running the application:
+
+** Install as zip and run it on a code editor like VScode (you can out your own images and edit it if you would like) **
+– Don't delete or edit Main function unless you know what you are doing, ok?
+– If it doen't run check your extensions or check for update.
+
 # Team Members:
 
 - Richard  ==> Overall HTML, CSS and Backend management
 - Hoang    ==> Location and Movement
 - Samip    ==> Battle and fight mechanics
 
-# Technologies used:
+# Short description of the division of work:
 
+* Hoang   = Responsible for making the map, dragonballs collection and movement for the player to explore and
+            achieve win condition.
+
+* Richard = Responsible as the Group leader for work distribution and Overall HTML,CSS and Backend as well as
+            setting win condition 1.
+
+* samip.  = Responsible for the items, battle system, fighting mechanics and for win condition 2.
