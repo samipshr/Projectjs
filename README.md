@@ -30,4 +30,5 @@ collect all seven and you win the game, simple.
 - Hoang    ==> Location and Movement
 - Samip    ==> Battle and fight mechanics
 
-# Technologies used
+# Technologies used:
+
