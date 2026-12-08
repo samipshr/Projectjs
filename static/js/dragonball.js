@@ -134,7 +134,7 @@ function collect(){
         // inventory.add(locations[currentLocationId].dragonball)
         locations[currentLocationId].dragonball = ""
         removeDB()
-        if (dragonBallsFound.length === 7) {document.querySelector("#win-popup").showModal();}
+        if (dragonBallsFound.length === 7) { showEnding(); }
     }
 }
 function drawCollectedBalls(){

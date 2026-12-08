@@ -35,14 +35,14 @@ const enemies = {
         image: "images/raditz.png",
         background: "images/jingeru-village.jpg",
         health: 10,
-        xp: 10
+        xp: 15
     },
     muscle_point: {
         name: "Android 16",
         image: "images/android16.png",
         background: "images/muscle-tower.jpg",
         health: 15,
-        xp: 10        
+        xp: 10    
     },
     yunzabit_point: {
         name: "Piccolo (former)",
@@ -56,7 +56,7 @@ const enemies = {
         image: "images/weak.png",
         background: "images/papaya-island.jpg",
         health: 5,
-        xp: 10   
+        xp: 10
     },
     north_point: {
         name: "Friza (weakened)",
@@ -64,6 +64,13 @@ const enemies = {
         background: "images/north-capital.jpg",
         health: 20,
         xp: 25   
+    },
+    karin_point: {
+        name: "Invader",
+        image: "images/Alien.png",
+        background: "images/karlin-land.jpg",
+        health: 20,
+        xp: 25
     }
 };
 
@@ -240,6 +247,19 @@ function winBattle() {
         message += " You also found some Dumplings!";
     }
     showMessage(message);
+}
+
+const requiredEnemies = ["satan_point", "pilaf_point", "central_point", "jungle_point", "jingeru_point", "muscle_point", "yunzabit_point", "papaya_point", "north_point", "karin_point"];
+
+function allEnemiesDefeated() {
+    return requiredEnemies.every(id => defeatedEnemies.has(id));
+}
+
+function showEnding() {
+    const warrior = allEnemiesDefeated();
+    document.getElementById("ending-normal").classList.toggle("hidden", warrior);
+    document.getElementById("ending-warrior").classList.toggle("hidden", !warrior);
+    document.getElementById("win-popup").showModal();
 }
 
 // full new game: enemies come back

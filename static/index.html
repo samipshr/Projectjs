@@ -71,10 +71,20 @@
 </dialog>
 
 <dialog id="win-popup">
-    <h2>You collected all 7 Dragon Balls!</h2>
-    <p>The sky goes dark as the Eternal Dragon rises. Your wish is granted. The world is safe again!</p>
+    <div id="ending-normal">
+        <h2>You collected all 7 Dragon Balls!</h2>
+        <p>The sky goes dark as the Eternal Dragon rises. Your wish is granted. The world is safe again!</p>
+    </div>
+
+    <div id="ending-warrior" class="hidden">
+        <h2>True Warrior Ending!</h2>
+        <p> You collected all 7 Dragon Balls and defeated every enemy.
+            The Eternal Dragon bows to the strongest fighter on Earth. Your wish is granted!</p>
+    </div>
+
     <button id="play-again-button" type="button">Play Again</button>
 </dialog>
+
 <dialog id="block-move-popup">
     <h3>You can not move here!</h3>
 </dialog>
