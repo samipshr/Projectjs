@@ -137,3 +137,13 @@ function collect(){
         if (dragonBallsFound.length === 7) {document.querySelector("#win-popup").showModal();}
     }
 }
+function drawCollectedBalls(){
+    const figure = document.querySelector("#dragonball-ic");
+    figure.innerHTML = "";
+    for(let i = 0; i < dragonBallsFound.length; i++){
+        const db = document.createElement("img");
+        db.alt = dragonBallsFound[i];
+        db.src = `images/${dragonBallsFound[i]}.png`;
+        figure.appendChild(db);
+    }
+}

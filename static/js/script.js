@@ -111,7 +111,7 @@ const locations = {
         dialogue: "By order of the King, all citizens are advised to stay alert! Rumors say someone is trying to gather all seven Dragon Balls to rewrite the world's fate. Have you gathered any clues yet?",
         dragonball: "",
         dbid:"central_db",
-        north: "north_point", west: "ginger_point", south: "pilaf_point", eats: "satan_point"
+        north: "north_point", west: "ginger_point", south: "pilaf_point", east: "satan_point"
     },
     pilaf_point: {
         img: "images/pilaf_castle.jpg",
@@ -537,3 +537,71 @@ saveBtn.addEventListener("click", function () {
         });
 });
 
+function loadGame(save) {
+
+    // player stats
+    player.health = save.player.health;
+    player.maxHealth = save.player.maxHealth;
+    player.lives = save.player.lives;
+    player.level = save.player.level;
+    player.xp = save.player.xp;
+
+    // items
+    inventory.length = 0;
+    for (let i = 0; i < save.inventory.length; i++) {
+        inventory.push(save.inventory[i]);
+    }
+
+    // beaten enemies
+    defeatedEnemies.clear();
+    for (let i = 0; i < save.defeatedEnemies.length; i++) {
+        defeatedEnemies.add(save.defeatedEnemies[i]);
+    }
+
+    // NPC rewards already given
+    claimedNpcRewards.clear();
+    for (let i = 0; i < save.claimedNpcRewards.length; i++) {
+        claimedNpcRewards.add(save.claimedNpcRewards[i]);
+    }
+
+    // collected dragon balls
+    dragonBallsFound = save.dragonBallsFound;
+
+    // where the uncollected balls are hidden
+    for (const id in save.ballSpots) {
+        locations[id].dragonball = save.ballSpots[id];
+    }
+
+    // refresh everything on screen
+    renderInventory();
+    updatePlayerDisplay();
+    drawCollectedBalls();
+
+    // go back to the saved location
+    setLocation(save.currentLocationId);
+    removeDB();
+}
+
+// Load button on the main menu
+const loadBtn = document.querySelector("#load-button");
+loadBtn.addEventListener("click", function () {
+    click.play();
+
+    fetch("/api/load")
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (save) {
+            // an empty save.json is {}, so there is no player in it
+            if (!save.player) {
+                alert("No saved game found yet.");
+                return;
+            }
+            loadGame(save);
+            hideNotice();
+            changeSection(mainPage, mapPage);
+        })
+        .catch(function () {
+            alert("Could not load. Is the server running?");
+        });
+});
