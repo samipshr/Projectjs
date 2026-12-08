@@ -17,7 +17,7 @@ const npcRewards = {
 
     baseru_point: {
         item: "Healing Capsule",
-        quantity: 1,
+        quantity: 3,
         message: "A local scientist gives you a healing capsule."
     }
 };
