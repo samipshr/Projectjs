@@ -496,7 +496,7 @@ function gameOver() {
     alert("Game Over! You ran out of lives. Starting a new game.");
 }
 
-// ===== SAVE =====
+//  SAVE
 const saveBtn = document.querySelector("#save_btn");
 saveBtn.addEventListener("click", function () {
     playSound(click);
@@ -576,8 +576,6 @@ function loadGame(save) {
     renderInventory();
     updatePlayerDisplay();
     drawCollectedBalls();
-
-    // go back to the saved location
     setLocation(save.currentLocationId);
     removeDB();
 }

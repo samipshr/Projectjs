@@ -33,13 +33,12 @@ collect all seven and you win the game, simple.
 
 # Instructions for running the application:
 
-** Install as zip and run it on a code editor like VScode (you can out your own images and edit it if you would like) **
-– Don't delete or edit Main function unless you know what you are doing, ok?
-– If it doen't run check your extensions or check for update.
+** This game can be played online at https://the-fantasic-three-project.onrender.com/ 
+Note: Save files are deleted on the server side after 15 minutes of inactivity 
 
 # Team Members:
 
-- Richard  ==> Overall HTML, CSS and Backend management
+- Richard  ==> HTML, CSS and Backend 
 - Hoang    ==> Location and Movement
 - Samip    ==> Battle and fight mechanics
 
@@ -48,7 +47,7 @@ collect all seven and you win the game, simple.
 * Hoang   = Responsible for making the map, dragonballs collection and movement for the player to explore and
             achieve win condition.
 
-* Richard = Responsible as the Group leader for work distribution and Overall HTML,CSS and Backend as well as
-            setting win condition 1.
+* Richard = Responsible as the Group leader for work distribution, Render management and Overall HTML,CSS and Backend as well as
+            setting win condition 1. 
 
-* samip.  = Responsible for the items, battle system, fighting mechanics and for win condition 2.
+* samip.  = Responsible for the items, battle system, fighting mechanics, player state and for win condition 2.
